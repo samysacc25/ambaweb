@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AmbaAuto.API", "AmbaAuto.API.csproj", "{EE641CE3-BEF4-61F7-F5E4-D896BFDD2BA6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE641CE3-BEF4-61F7-F5E4-D896BFDD2BA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE641CE3-BEF4-61F7-F5E4-D896BFDD2BA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE641CE3-BEF4-61F7-F5E4-D896BFDD2BA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE641CE3-BEF4-61F7-F5E4-D896BFDD2BA6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2B182A2-C9D8-45C5-A5F6-548B767AA964}
+	EndGlobalSection
+EndGlobal
